@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PawProtect - Animal Charity</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        scroll-behavior: smooth;
+        color: #333;
+    }
+
+    header {
+        background: #ff914d;
+        color: white;
+        padding: 20px 0;
+        text-align: center;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+    }
+
+    section {
+        padding: 50px 20px;
+        text-align: center;
+    }
+
+    section img {
+        max-width: 100%;
+        border-radius: 10px;
+        margin-top: 20px;
+    }
+
+    #mission {
+        background: #fff3e6;
+    }
+
+    #programs {
+        background: #f0fff0;
+    }
+
+    #donate {
+        background: #e6f0ff;
+    }
+
+    .program-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        margin-top: 30px;
+    }
+
+    .program {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        width: 250px;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 10px 20px;
+        background: #ff914d;
+        color: white;
+        border-radius: 5px;
+        text-decoration: none;
+        margin-top: 15px;
+        transition: background 0.3s;
+    }
+
+    .btn:hover {
+        background: #ff7722;
+    }
+
+    footer {
+        background: #333;
+        color: white;
+        padding: 15px;
+        text-align: center;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>PawProtect - Animal Charity</h1>
+    <nav>
+        <a href="#mission">Mission</a>
+        <a href="#programs">Programs</a>
+        <a href="#donate">Donate</a>
+    </nav>
+</header>
+
+<section id="mission">
+    <h2>Our Mission</h2>
+    <p>We are dedicated to rescuing, protecting, and rehabilitating animals in need. Our goal is to create a safe world where animals can live free from cruelty.</p>
+    <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAJQAlAMBIgACEQEDEQH/xAAcAAAABwEBAAAAAAAAAAAAAAAAAQIEBQYHAwj/xAA7EAACAQMDAgQDBAkDBQEAAAABAgMABBEFEiEGMRNBUWEUInEHMoGRFSMkQqGxweHwM1LRYnKCksJT/8QAGQEAAwEBAQAAAAAAAAAAAAAAAAMEAQIF/8QAJxEAAwACAgIBAwQDAAAAAAAAAAECAxESIQQxQRMiMgUjYaEzQlH/2gAMAwEAAhEDEQA/ALAKWKSKWKaKDzXSCKS4fZEvPma7afBHPNiUZUAmmGv6jNHbRafp6CCW5+d2TjbHnjn1PFTZs/03pLsfiw8+99D638L4xLeNhPNnkgfKg9T61S+suqDdXcq27ZSImKBQcDjgt+Jq2WyppGmXk7HdcJbO4JPovFYzqmbHU/AkYkhQ3PvUa5Za+5lszONfahVze3ifrHl3r5jtirX0P1Bcgx28Z/URHJfPJY+VVJ3EigYHNSOnKtmmYowpznIrvNE6OpbT2bPa6nbNIoljtwW8ttWaK1svBVhEn/qKwqz1d1njMjFsGtX07V1m05WDc4H5is8dPtU9iM6XtEtqECp2SN/QOvaqd1Fql3pNu8llZgN5nOeParDqWqIfDXcA3nTe5WG8gaGcZDDg47VPltq3KfQ/FC4baMU1PqK4vpwFLlyTken1orHV72wu47iORkkVsghq7dQaX+htZuEZR8zEggY4qE1O5UR8EA4qlYYqAdUuzdtFu06n0WPU4MJcr8k8fkWHn+VJYMjFWUqR5HvVW+xO8kK6lbOcpsWQD3yRWgXNtHeFlHyzgblP+72rvDn46mibLhTbaIfvRUbBo2IdSpHcEUVXb2SAoUKFADICliiFLFacnewOLhQThTwfx4qt9TapFY6tAyrljBtJP/Tx/MGp8Dkc486p/WenXd1qkXwsTSmZWK7F+75nP8/xqPyo7VFfjV05Gt91I9zb3sef9aEpx5egqt6upuNQmuJgojfaQTwSNopxa2Et1dpYwMHmkcBivIUDufpUr9oFtFbpY2EVvGGhiAaXb8x49an9PZVvfRV4Njyfq1wq1JJE2zxZHMca/mfpTXT444oxkgeua4a5qDiRIfDZINvBzt39+xwcc/n7VqXOtGN8Z2ywaTeWk0zW9zZp4R435+Ye4NWXpzUcWlwM8RDcPcVmGhNcPKsKBpN/7xOcN9R5c/wrYOm+kLw6RLKQVE0exQe/cVvBxfRw7VR2MdD1WW+1aZnwyr7ZxVit76LUZPDtw0VxHyYmI5/4+lVfUtBvunZ5by3XxcxFducYOOD71U+j9Y1G2m8b4e6uroygNEMEsSTygAyCPPOQRntxU30fqOqT9D3l4aWiy/acsZa1kcbWbhmxyKz4aXNezmKCKW5kYZQRjPHc/wAKvv2lXUGoLBNEcb0BZTxtbzGPWor7MJSNRubWRj+0W7qobseD29DTYtqDlrbLL9lcX6P0ya6bhrkhUz5qP71brfUCt+F3gqSeap8btZ9MWNxDxsTY4Hk3aoyPXZTIzR53ONoUc5J7YpWmzvpGk3T+NZrKRyZGAPqKZUURkWzt4ZTlkQBvrQNerglzjSZ5mVp29B0KTQpos4AUoUQpVach0y1y2vrzTHtNPnjt2mIWWVic+HzkDHqcU+FLFc1KpaZ1NOXtEPoGg2+ixYRvGnf78pXH4AeQrv1jp6zaGZIYRNeuNiYGdp7k/h2qQNTWlCI2pknX9XECxcj+VTeRiXDU/A/DkfPbMZtNHNpI0V2p8WNcyBxyG9KKSJLoiKSIMRxjFWbV7u3n1O/mib5JGJFR1mkbBfBG7efvj09Kh5Pey5La7JTpnpy3hiW7mUBc/q1xwT6mrbb9daDZJJaS30UcsYwAZAST9KhuokePQ47aGXwpBEAGHkcVgupCQajO13DtkZySAfPPl7V6UQlP8nn3XKj1RZz2uuwYZRIjplXIxwf51CQ9PQaDqLT2dsgL5G4DGKqv2Fx3Gbhm1N7mzjAWCM7x4fmRhhgceSkj3rT9XdYpdsseYpFOW/2kVJmxcVtFGLJt6Zlv2paUilL20UI0wBfaOGbzJ+tPOitHtn0Ow1KEFLiNyGJ5z/gz/gp31tcwXun2qwuHU5wQandK09bTpuBIl5aJXIHmc80nEuWkOyPimysaN4X6X1PpvUBtS6BktiR3B54/zyrl0z058DIbq/Aa4DHw07hMcZPvU9PZwXMsUk8Su8D7o3/eUg54Ndz6nue9Xx46mtsjvyG50gjyeaI0ZoqoJgqFChQByFKoqUK0AxSvOiApQoAHbnvUtNfi10tGZFELArIG8qiafbBeaZPA4DFRlQan8lN4+h2BpX2ZPr8LRXkvgg7GYnaKcdOaqmmRtLcqXhgYO+OSEPDYHt3qZvbORVaR1ABz+7iq7c25RywTKEYZfUedRzHSZW77aND6giSawEsUgdGUFWByGXyNZH1BLpcMzpfsruOyAbm/tTy1+M09v0RJPcGyuJALZjIdqq4wPpg9/rz5VEPooYO7kKyMN4cZIycVdy+RUYnSejR/smnhW6Hw8oaB+xTt9MeVXnrjW4La3GnRyK13MpZ1zzHEOGY/mAPrWZ9PaJp2l6Qb6wlv5tSmYRqlsxyPUhR9AMntmn81n8HAlpcSmTU7gh7x2bcyeiFvPHn70nLf26Oli40MLSN5JlijDEKcBa1aztWHT1vHMSGVcgjkj2qF0DR0hgWcAZ4IDDz9KmpbrNq4lchc4VQOaTC40gyVyRDNwxHP40RNAnLelEa9FkIVA0KKgAqFChQAmlCkilCtAUKOio6ABTixnaK5jCjJkYJt9c8H8hk/hTel27Kt1A7dlkH8QV/+q1Sq6ZzktxPJHTqazX4H9UBtBwSKoV1HtDMeMeVWm96ght9TayvWUW118qux4jcds+x7VGaxp5BIQgqTkEedT5cLxPQ3x86zTv5IjS7mwmt7nStcjBsrhSA5HMTHzFQcvQ+oxSltL1iGeLPys8uSR71Iz2b/AKyuMNl86nHPftXCp6HtfKLRouzp7RzJLdQ3OtyReArQ5xCnmSSTz/mK4WdqZn3HJZjkn1rhYwZPIwO9WbRrNI4xJLwo7k1mnTMdcVtknZb0sjbkA/MpyfId6TdS72Cr9xeBzXS8ZfBjEfZs5+lM6bOHhW69innWSft9AojR0VNFhGk0ZpJoAGaOk0KABSxSaUK0A6Oio6ADAJ7d663lmy28aLLErzMN7uf9NO5IHmfIenekwAmVAO+4YqU6js4v0b4jplgtJy5LjTgZERe1foxfqiaY6jLBdYLBj90/Kw9RXbR+qriyg+FvQ08CptTPcU91PT4ZEkjZCzs67ZPNPXH+elVW6t5LWRlkG4D94djV2PPGedZPZ51+NfjVvF2i0W/VGm3Mu2RHifGAH8/bNOVurZ2JQ7c+p4FUdE8dwiYyc9yB+dFMs1sxim3RsP3S3B/oRXF+JLepZRj8q0t1JdIuqdNjvUsLVWmlLYLgYXPsamXvL25KLKNiZwsanjvwff8Asayq0wmpW7RKMLKD8o/nWmW1w9zLBFAwDlsc9sd/6Y/GqMGKcUO0ttHn+ZlvLkjHvU0XeCxmltYsbXYKDwcYPp/nvTV1KOUbhh3qe0OxxEN0jNx9Kj9cjSO+KoMcZNeZGXJdPmex9GMUKYI80RoGiJppwEaSaMmkmgAZo6TQoAXShSaUK0A6INk4o/eoP9IYu3Un94ipvI8hYdbKfG8d520izaaAb6AH/eP5086uuSkTQYOCO48qYdPv8Rcxyf8A5sM+9c+umklgvraD/XkgYR/93kKXWack8pOlhrHfGil31rN8UIypMrYZVXk48jTKfT47h0tRdQm7Y4aHvtH1FV9epbuOe5ud/wCsaILnzGBjFF0tdS7pLiQs88rZJA5xSE8m97KHONL0XzSfsxsb5lfUb+7AAxttyqA+vcE0+vvs0Fu5j0nWLtcDAjugsqEEYx2BqN0Pqa7jmaJpQVUZKN6fX1q63WuR/F2cAYZki3murzcY5bMhU6466MxPSupWFy9pKkKTAZQBseIvqvHNSWg2lxZ6mkl3C6BAdu794njjyPnU99pl2kvSQ1CIlLm1lWW3kHr5j6YpGk3Yu9Miu+9rfWnilDztcAZ/rWz+o5cWP1ua+f8AgnJ+mYs9q/VT/ZddFuvFQcjJ9K49URgSwyjHzDBqM0WXZcbEY+GcFTmpbqdSba3cDgEjNPx1toXknRX6I0AaJqpJxJoiaBpJoAFCioVoHbFHR0eKAEyfcNQcXTd/e3njgeHbE8uWwR7irVptr8VchG/01GWpr1hqgs7Zo4TtAGMDivO83i9bLvDqpT0PLUwaVZFrcGTZjewH3qq3UutW91P4itsLcc+VSHQV+b/Rr+SZ9zwMQAfJSKoHUm97mRk45Pap5bitL0UOVe9+zv8Ao2w1jU4Y5IVVpkuPGZW4dvDPh4HrnJ+oFQyw6jp0FxFBbbZ42KMCfm98D/mkdN3ci9Q2KTYEay+ISeeEBc8f+NaRJp1vrc7XME4X4hFkjZRuV8gZ+lPbfJHGtS9lC6E0nV9W1XZOjrACfGlfjLZ4AH0rXNR6Quvh4p9OnjN5BBsjDnAY81A6wkmg6G8emnFwiFlPbLVSumvtP6pbWY7Wcrc+IwREf5Chz/GqXhml2iVZaT6ZN46lk6M1ew1zTZAuwLvZgWWQnhgABlfUdxx35w23xWukR20NxsgguZYwgPOzO4D8iK1XrO+i0vQrq9IQs0e1A3ZnPbOP84rzuWuLm4MbYwPvFWyDUuTHvpropx5Hrr2aJovUrNdCK2XcOwNaPEJNS0wpLw5AK4PmKxbp4rZ3CZHtWz9PT+LbL9KUqayI6uU4IEqVJVu4PNEad6kv7fPgYG7sKb7K9dPaPMa0ziRSSK7lPaiMZ9K0w4Yoq7+GfShQA5EJ9KWIT6VJ/D+1KFv7UAJ0pCkVxjvt/Os+62uCzlCefOtKtI9kje64rN+vYQWaRfXB9q87yp+8u8V9C/sphX4PXJOdxCr38sGqvrQKXLq3YHtVs+ynI0zXZGIEasq9uc4qqdSyK11Iyn8qTXtFE/I46P0iK6iv9QmiVvCHhRkjOCwO7H4H+NFBrcumavHbvdRh4h8mxTtK4HByOTnyHYDvzVq6UgWHpK0ZD81whlY+5/tiq51DoiXZJI+cchl7iqFLkSrVPiywfpO31+0FrdAWl3yCH+ZG91b+hqDj6Jnt9RW5n1C2jiU7vEZAu0eoINQemWGsWt1EjN49mGycfMSPQDg59ua63ek6pevtvEaO1dyFdpASyg/ugds++fwprtpAsEt/l0TvXOu3vUVlaaVpwzHazbnuSMeMwBUFR6DJ79/wqqQ6c9jGIpVxIB81Xa003YsbqAFj7KOB9KlNd6Ye50mK5iX9qSPcygdx6Um+dMyXCM5STbMjehzWxdITB7VMHIArHpoWjfDAgjuDWkdDXmYouRggVNfwylLcssepQft0pHZsGm4g9qmbuLe6vjuK5CD2r1cb3KZ5VrVEZ8P7Ufw/tUp8P7UoQe1MOCK+G9qFS/w/tRUGnbYKUEX0oUKwA9gAJHcVl3XLFbueMfdbDEe9ChUXk/kizxvkc9Kotp9nc1xB8slxcSNIfXado/gKoOqSMwck85NChU/+yKZ/Fl/6bkZulNO8v2de30pncOwm2k7gfWhQq74I59sd6Qih7tSqsqxFgGGcH1pxrpCW1hgD5YMjPuaKhXIL2dNNJa3idzuJweavEYDRoSO6ijoVkv8AeQX/AI2ZP9olnDZ62/gLtEih2Hlmj6ImdZvDB+UHihQqTN7ZXi9I1eA7oV3c11VR6UKFWeO/2yHN+QvaKMKKFCqBQvaPSioUK0D/2Q==" alt="Animal Rescue">
+</section>
+
+<section id="programs">
+    <h2>Our Programs</h2>
+    <div class="program-list">
+        <div class="program">
+            <h3>Rescue Operations</h3>
+            <p>We save stray, injured, and abused animals and provide them with medical care and shelter.</p>
+        </div>
+        <div class="program">
+            <h3>Adoption Drives</h3>
+            <p>We organize adoption events to find loving homes for rescued animals.</p>
+        </div>
+        <div class="program">
+            <h3>Awareness Campaigns</h3>
+            <p>We conduct educational programs to promote kindness and responsibility towards animals.</p>
+        </div>
+    </div>
+</section>
+
+<section id="donate">
+    <h2>Make a Difference</h2>
+    <p>Your donations help us feed, shelter, and provide medical care to rescued animals.</p>
+    <a href="#" class="btn" onclick="donateNow()">Donate Now</a>
+    <img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6" alt="Donation Support">
+</section>
+
+<footer>
+    <p>© 2025 PawProtect Animal Charity. All rights reserved.</p>
+</footer>
+
+<script>
+function donateNow() {
+    alert("Thank you for your kindness! Redirecting you to the donation page...");
+    window.location.href = "https://example.com/donate";
+}
+</script>
+
+</body>
+</html>
